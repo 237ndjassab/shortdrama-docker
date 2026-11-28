@@ -4,7 +4,7 @@ const path = require("path");
 dotenv.config({ path: path.resolve("./.env") });
 
 const env = {
-  port: +process.env.APP_PORT || 3000,
+  port: +(process.env.PORT || process.env.APP_PORT || 3000),
   host: process.env.APP_HOST || "0.0.0.0",
   appname: process.env.APP_NAME || "ShortDramaAfrica",
 
